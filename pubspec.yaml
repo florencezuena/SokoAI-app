@@ -1,0 +1,20 @@
+name: sokoai
+description: "SokoAI - Smart AI-driven marketplace. Real-time shopping intelligence that connects buyers and sellers instantly. Natural language search, price matching, and seamless transactions."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
